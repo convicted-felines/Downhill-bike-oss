@@ -1,0 +1,8 @@
+#	成就配置表
+#	Id		Name	AchievementName	AchievementDescription
+#	int		string	string	string
+#	编号	策划备注	名称	成就名称	成就描述
+	2	速度超过140km/h	超速了	超速了	超速了描述
+	3	获得所有饰品和车辆	收藏家	收藏家	收藏家描述
+	4		飞起来	飞起来	飞起来描述
+	5	到达最高峰	比山高	比山高	比山高描述

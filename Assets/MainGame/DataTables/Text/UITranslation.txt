@@ -1,0 +1,153 @@
+#	配置表
+#	Id		Name	ChineseSimplified	English	ChineseTraditional	Korean
+#	int		string	string	string	string	string
+#	编号	策划备注	名称	中文简体	英语	中文繁体	韩语		
+	100	UI翻译	速降单车	速降单车	Downhill Bike	速降单车	Downhill Bike
+	101		生涯模式	生涯模式	Career Mode	生涯模式	Career Mode
+	102		自由模式	自由模式	Free Mode	自由模式	Free Mode
+	103		设置	设置	Settings	设置	Settings
+	104		音乐	音乐	Music	音乐	Music
+	105		音效	音效	SFX	音效	SFX
+	106		语言切换提示	部分界面翻译可能在下次打开游戏时生效	Some UI translations may take effect the next time you launch the game	部分界面翻译可能在下次打开游戏时生效	Some UI translations may take effect the next time you launch the game
+	107		结语	呜呼，看起来你到达了最高的山顶通关了这个游戏（半成品游戏，希望你玩的开心。我是一个独立开发者，这是我制作的第一个比较完整的游戏，如你所见这个游戏还十分简陋，如果你有任何想法都可以告诉我，我将在后面继续完善它，感谢你的游玩！	Whoa, looks like you've reached the highest peak and cleared the game (it's still a work in progress—hope you had fun). I'm an indie developer, and this is the first fairly complete game I've made. As you can see, it's still quite rough around the edges. If you have any ideas, feel free to tell me—I'll keep improving it. Thanks for playing!	呜呼，看起来你到达了最高的山顶通关了这个游戏（半成品游戏，希望你玩的开心。我是一个独立开发者，这是我制作的第一个比较完整的游戏，如你所见这个游戏还十分简陋，如果你有任何想法都可以告诉我，我将在后面继续完善它，感谢你的游玩！
+	108		商店	商店	Shop	商店	Shop
+	109		车辆	车辆	Bikes	车辆	Bikes
+	110		角色	角色	Riders	角色	Riders
+	111		饰品	饰品	Accessories	饰品	Accessories
+	112		购买	购买	Buy	购买	Buy
+	113		卸下	卸下	Unequip	卸下	Unequip
+	114		装备	装备	Equip	装备	Equip
+	115		特技	特技	Stunts	特技	Stunts
+	116		小游戏开始确认	A　确认	A　Confirm	A　确认	A　Confirm
+	117		小游戏关闭	B　关闭	B　Close	B　关闭	B　Close
+	118		体力消耗	体力消耗	Stamina Cost	体力消耗	Stamina Cost
+	119		金钱奖励	金钱奖励	Cash Reward	金钱奖励	Cash Reward
+	120		时间限制	时间限制	Time Limit	时间限制	Time Limit
+	121		用时	用时	Time	用时	Time
+	122		行驶里程	行驶里程	Distance	行驶里程	Distance
+	123		挑战成功	挑战成功	Challenge Complete	挑战成功	Challenge Complete
+	124		挑战失败	挑战失败	Challenge Failed	挑战失败	Challenge Failed
+	125		体力补充提示	是否观看一个广告补满体力？	Watch an ad to refill stamina?	是否观看一个广告补满体力	Watch an ad to refill stamina?
+	126		金钱补充提示	是否观看一个广告获得{0}金钱？	Watch an ad to get {0} cash?	Watch an ad to get {0} cash?	Watch an ad to get {0} cash?
+	127		离开游戏	离开游戏	Quit Game	离开游戏	Quit Game
+	128		平均时速	平均时速	Avg. Speed	平均时速	Avg. Speed
+	129		传送塔维修提示	拾取三种零件来组装修复传送塔	Collect three parts to repair the teleporter	拾取三种零件来组装修复传送塔	Collect three parts to repair the teleporter
+	130		传送确认	是否开始传送	Start teleport?	是否开始传送	Start teleport?
+	131		拾取提示	A 拾取	A Pick Up	A 拾取	A Pick Up
+	132		离开传送提示	B 松手	B Release	B 松手	B Release
+	133		敬请期待	敬请期待	Coming Soon	敬请期待	Coming Soon
+	134		开始踢球玩法	把球全部踢进球门	Kick all the balls into the goal	把球全部踢进球门	Kick all the balls into the goal
+	135		成就	成就	Achievements	成就	Achievements
+	136		回到菜单	回到菜单	Back to Menu	回到菜单	Back to Menu
+	137		下一关	下一关	Next Level	下一关	Next Level
+	138		再试一次	再试一次	Retry	再试一次	Retry
+	139		特技玩法提示	在限时内释放特技达到指定的分数	Perform stunts within the time limit to reach the target score	在限时内释放特技达到指定的分数	Perform stunts within the time limit to reach the target score
+	140		过关分数	过关分数	Clear Score	过关分数	Clear Score
+	141		解锁了	解锁了	Unlocked	解锁了	Unlocked
+	142		金币不足	金币不足	Not enough gold coins	金币不足	
+	143		金币	金币	Gold	金币	
+	144		体力	体力	Stamina	体力	
+	145		作者的话	这里是游戏开发者的一点碎碎念，我是一个独立开发者，有一天我突然有一个自行车游戏的灵感，接着经过不懈的努力我终于制作出了这个最初的版本，如果你游玩以后有任何想法都可以告诉我，我将继续完善它，这个游戏开发过程中使用了很多公共素材，在这里我暂时不能一一感谢，统一感谢所有人的分享，当然还有你的游玩 :)	A few words from the developer. I'm an indie creator who one day got the idea for a bike game, and after a lot of hard work finally shipped this first version. If you have any thoughts after playing, please tell me—I'll keep improving it. This project uses many public assets; I can't thank everyone individually right now, so a big thanks to all who share, and of course to you for playing :)	这里是游戏开发者的一点碎碎念，我是一个独立开发者，有一天我突然有一个自行车游戏的灵感，接着经过不懈的努力我终于制作出了这个最初的版本，如果你游玩以后有任何想法都可以告诉我，我将继续完善它，这个游戏开发过程中使用了很多公共素材，在这里我暂时不能一一感谢，统一感谢所有人的分享，当然还有你的游玩 :)	
+	146		自由模式挑战提示	欢迎来到速降山脉，还有{0}个挑战等待完成。	Welcome to the Downhill Mountain Range, where {0} challenges await to be completed.		
+	147		触屏控制	触屏控制	Touch screen control	Touch screen control	Touch screen control
+	148		摇杆控制前进	摇杆控制前进	Joystick controls forward movement	Joystick controls forward movement	Joystick controls forward movement
+	149		扳机控制前进	扳机控制前进	Trigger controls forward movement	Trigger controls forward movement	Trigger controls forward movement
+	150		关闭	关闭	Close	关闭	Close
+	200	提示文本	留空	前空翻	Front Flip	前空翻	Front Flip
+	202		自由骑行	自由骑行	Free Ride	自由骑行	Free Ride
+	203		新手赛	新手赛	Rookie Race	新手赛	Rookie Race
+	204		新手关语句1	使用左摇杆行走，右X跳跃	Use the left stick to walk, and right X to jump	使用左摇杆行走，右X跳跃	Use the left stick to walk, and right X to jump
+	205		新手关语句2	按L骑上单车	Press L to mount the bike	按L骑上单车	Press L to mount the bike
+	206		新手关语句3	很好，接下来骑行到前方红色光柱终点	Great! Now ride to the red beacon ahead	很好，接下来骑行到前方红色光柱终点	Great! Now ride to the red beacon ahead
+	207		新手关语句4	左摇杆或者RTLT扳机键控制自行车前进后退	The left joystick or the RTLT trigger button controls the forward and backward movement of the bicycle	The left joystick or the RTLT trigger button controls the forward and backward movement of the bicycle	The left joystick or the RTLT trigger button controls the forward and backward movement of the bicycle
+	208		新手关语句5	左摇杆控制自行车方向	The left joystick controls the direction of the bicycle	The left joystick controls the direction of the bicycle	The left joystick controls the direction of the bicycle	The left joystick controls the direction of the bicycle
+	209		新手关语句7	滑动屏幕中间区域或者右摇杆调整视角	Swipe the center of the screen or use the right stick to look around	滑动屏幕中间区域或者右摇杆调整视角	Swipe the center of the screen or use the right stick to look around
+	210		序章1提示语句	尝试通过所有路径点并达到终点	Pass all checkpoints and reach the finish	尝试通过所有路径点并达到终点	Pass all checkpoints and reach the finish
+	211		序章2提示语句	越野车能很好的应对崎岖路面，右上方蓄力条满后按下R可以开始冲刺	Off-road bikes handle rough terrain well,Press R when the upper right power bar is full to start sprinting	越野车能很好的应对崎岖路面	Off-road bikes handle rough terrain well
+	212		序章3提示语句1	骑行时按住X可以蓄力跳跃	Hold X while riding to charge a jump	骑行时按住X可以蓄力跳跃	Hold X while riding to charge a jump
+	213		序章3提示语句2	跳跃释放时左摇杆输入值可以叠加对应方向速度	On jump release, left-stick input adds speed in that direction	跳跃释放时左摇杆输入值可以叠加对应方向速度	On jump release, left-stick input adds speed in that direction
+	214		序章3提示语句3	尝试跳上前面平台	Try jumping onto the platform ahead	尝试跳上前面平台	Try jumping onto the platform ahead
+	215		序章3提示语句4	当车辆在空中时可以输入组合键释放特技	In the air, use combos to perform stunts	当车辆在空中时可以输入组合键释放特技	In the air, use combos to perform stunts
+	216		序章3提示语句5	尝试释放下面的特技通过关卡	Try the stunts below to clear the level	尝试释放下面的特技通过关卡	Try the stunts below to clear the level
+	300	交互点语句	出生点语句	将此处设置为出生点	Set as spawn point	将此处设置为出生点	Set as spawn point
+	301		传送语句	是否开始传送	Start teleport?	是否开始传送	Start teleport?
+	302		北面山脊速降线A	北面山脊速降线A	North Ridge Downhill Line A
+	303		北面山脊速降线B	北面山脊速降线B	North Ridge Downhill Line B
+	304		北面山脊速降线C	北面山脊速降线C	North Ridge Downhill Line C
+	305		北面山谷速降线A	北面山谷速降线A	North Valley Downhill Line A
+	306		地图环线	地图环线	Map Loop
+	307		北面阶梯谷速降赛	北面阶梯谷速降赛	North Terraced Valley Downhill Race
+	308		新手环线	新手环线	Rookie Loop
+	309		新手越野环线	新手越野环线	Rookie Off-road Loop
+	310		南面阶梯越野速降路线A	南面阶梯越野速降路线A	South Terraced Off-road Downhill Route A
+	311		西部山谷盘山路登山路线	西部山谷盘山路登山路线	West Valley Winding Road Climb
+	312		西部山谷盘山路下山路线	西部山谷盘山路下山路线	West Valley Winding Road Descent
+	313		南面阶梯越野速降路线B	南面阶梯越野速降路线B	South Terraced Off-road Downhill Route B
+	314		东部悬崖线	东部悬崖线	East Cliff Line
+	315		西部山谷速降路线A	西部山谷速降路线A	West Valley Downhill Route A
+	316		北面山谷速降线B	北面山谷速降线B	North Valley Downhill Line B
+	317		北面山谷速降线C	北面山谷速降线C	North Valley Downhill Line C
+	318		西部山脊速降线A	西部山脊速降线A	West Ridge Downhill Line A
+	319		西部山脊速降线B	西部山脊速降线B	West Ridge Downhill Line B
+	320		西部山谷速降路线B	西部山谷速降路线B	West Valley Downhill Route B
+	321		北向登山路线	北向登山路线	Northbound Climb Route
+	322		南部沙滩传送塔	南部沙滩传送塔	South Beach Teleporter	南部沙滩传送塔	South Beach Teleporter
+	323		南部阶梯中部传送塔	南部阶梯中部传送塔	South Steps Mid Teleporter	南部阶梯中部传送塔	South Steps Mid Teleporter
+	324		西部山脊传送塔A	西部山脊传送塔A	West Ridge Teleporter A	西部山脊传送塔A	West Ridge Teleporter A
+	325		西部山丘传送塔	西部山丘传送塔	West Hill Teleporter	西部山丘传送塔	West Hill Teleporter
+	326		西部山脊传送塔B	西部山脊传送塔B	West Ridge Teleporter B	西部山脊传送塔B	West Ridge Teleporter B
+	327		西北部山丘传送塔	西北部山丘传送塔	Northwest Hill Teleporter	西北部山丘传送塔	Northwest Hill Teleporter
+	328		西部坪地传送塔	西部坪地传送塔	West Plateau Teleporter	西部坪地传送塔	West Plateau Teleporter
+	329		北部山脊传送塔A	北部山脊传送塔A	North Ridge Teleporter A	北部山脊传送塔A	North Ridge Teleporter A
+	330		北部山脊传送塔B	北部山脊传送塔B	North Ridge Teleporter B	北部山脊传送塔B	North Ridge Teleporter B
+	331		北部山丘传送塔A	北部山丘传送塔A	North Hill Teleporter A	北部山丘传送塔A	North Hill Teleporter A
+	332		北部山丘传送塔B	北部山丘传送塔B	North Hill Teleporter B	北部山丘传送塔B	North Hill Teleporter B
+	333		东北部山丘传送塔	东北部山丘传送塔	Northeast Hill Teleporter	东北部山丘传送塔	Northeast Hill Teleporter
+	334		北部坪地传送塔	北部坪地传送塔	North Plateau Teleporter	北部坪地传送塔	North Plateau Teleporter
+	335		中部坪地传送塔A	中部坪地传送塔A	Central Plateau Teleporter A	中部坪地传送塔A	Central Plateau Teleporter A
+	336		南部悬崖传送塔	南部悬崖传送塔	South Cliff Teleporter	南部悬崖传送塔	South Cliff Teleporter
+	337		南部山丘传送塔	南部山丘传送塔	South Hill Teleporter	南部山丘传送塔	South Hill Teleporter
+	338		中部坪地传送塔B	中部坪地传送塔B	Central Plateau Teleporter B	中部坪地传送塔B	Central Plateau Teleporter B
+	339		中部坪地传送塔C	中部坪地传送塔C	Central Plateau Teleporter C	中部坪地传送塔C	Central Plateau Teleporter C
+	340		北部侧峰传送塔	北部侧峰传送塔	North Side Peak Teleporter	北部侧峰传送塔	North Side Peak Teleporter
+	341		沙滩盆地环线	沙滩盆地环线	Beach Basin Loop	沙滩盆地环线	Beach Basin Loop
+	342		南部森林环线	南部森林环线	South Forest Loop	南部森林环线	South Forest Loop
+	500	特技翻译	前空翻	前空翻	Front Flip	前空翻	Front Flip
+	501		后空翻	后空翻	Back Flip	后空翻	Back Flip
+	502		超级前空翻	超级前空翻	Super Front Flip	超级前空翻	Super Front Flip
+	503		超级后空翻	超级后空翻	Super Back Flip	超级后空翻	Super Back Flip
+	504		左旋	左旋	Left Spin	左旋	Left Spin
+	505		右旋	右旋	Right Spin	右旋	Right Spin
+	506		左转身	左转身	Left Whip	左转身	Left Whip
+	507		右转身	右转身	Right Whip	右转身	Right Whip
+	508		后转身	后转身	Back Whip	后转身	Back Whip
+	509		浮空	浮空	Float	浮空	Float
+	510		破风钻	破风钻	Wind Drill	破风钻	Wind Drill
+	600	成就翻译	超速了	超速了	Speeding	超速了	
+	601		收藏家	收藏家	Collector	收藏家	
+	602		飞起来	飞起来!!!	Take Flight!!!	飞起来!!!	
+	603		比山高	比山高	Higher Than Mountains	比山高	
+	604		超速了描述	速度超过140km/h	Reach over 140 km/h	速度超过140km/h	
+	605		收藏家描述	买空商店	Buy out the shop	买空商店	
+	606		飞起来描述	骑行时滞空时间超过4秒	Stay airborne for over 4 seconds while riding	骑行时滞空时间超过4秒	
+	607		比山高描述	达到世界最高峰	Reach the highest peak in the world	达到世界最高峰	
+	800	角色饰品翻译	车1	日常自行车	City Bike	日常自行车
+	801		车2	公路车	Road Bike	公路车
+	802		车3	特技小轮车	Stunt BMX	特技小轮车
+	803		车4	速降越野车	Downhill MTB	速降越野车
+	804		角色1	小美	Xiaomei	小美
+	805		角色2	大山	Dashan	大山
+	806		角色3	y-bot	Y-Bot	y-bot
+	807		角色4	x-bot	X-Bot	x-bot
+	808		女T恤	开发者衬衫女款	Developer Shirt (F)	开发者衬衫女款
+	809		男T恤	开发者衬衫男款	Developer Shirt (M)	开发者衬衫男款
+	810		女背心	女款背心	Women's Vest	女款背心
+	811		女长裤	开发者长裤女款	Developer Pants (F)	开发者长裤女款
+	812		女短裤	女款牛仔短裤	Women's Denim Shorts	女款牛仔短裤
+	813		男长裤	男款牛仔长裤	Men's Denim Pants	男款牛仔长裤
+	814		头盔黑	头盔黑色	Helmet (Black)	头盔黑色
+	815		头盔红	头盔红色	Helmet (Red)	头盔红色
+	816		头盔绿	头盔绿色	Helmet (Green)	头盔绿色
+	817		头盔蓝	头盔蓝色	Helmet (Blue)	头盔蓝色
+	818		板鞋女	女款板鞋	Sneakers (F)	女款板鞋
+	819		板鞋男	男款板鞋	Sneakers (M)	男款板鞋

@@ -1,0 +1,249 @@
+fileFormatVersion: 2
+guid: 7df77190366bb7544be7b67f60e96461
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 3
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton:
+    - name: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot8
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.15386951, y: 0.02863144, z: 0.13893664}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot7
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.14650188, y: 0.059341483, z: -0.018221436}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot6
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.12756872, y: 0.3215708, z: -0.03745105}
+      rotation: {x: -0.009257494, y: -0.0027689037, z: 0.030222269, w: 0.9994965}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot5
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.116695784, y: 0.7294313, z: -0.0027731033}
+      rotation: {x: 0.010377225, y: -0.0021830578, z: 0.030346623, w: 0.9994832}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot3
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: -0, y: 0.96378094, z: -0.008262009}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ball
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: -0, y: 1.0471873, z: 0.0027746963}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot2
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: -0, y: 1.1551713, z: 0.012309899}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot1
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: -0, y: 1.3868334, z: 0.010555312}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot9
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.26600742, y: 1.3534476, z: -0.063769236}
+      rotation: {x: 0.110745385, y: -0.03429808, z: -0.36284748, w: 0.92460847}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot10
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.46405017, y: 1.1761324, z: -0.031112207}
+      rotation: {x: 0.1841583, y: -0.2552631, z: -0.28247896, w: 0.9061634}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot19
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.62319, y: 1.000291, z: 0.03999641}
+      rotation: {x: -0.03170618, y: -0.25724438, z: -0.4062317, w: 0.8762396}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot20
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.6252564, y: 1.0012065, z: 0.06955234}
+      rotation: {x: -0.07380056, y: -0.2842251, z: -0.43024814, w: 0.85361356}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot23
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.6241748, y: 0.97696185, z: 0.041490734}
+      rotation: {x: -0.048166342, y: -0.24885261, z: -0.55338216, w: 0.7934233}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot22
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.5994616, y: 1.0052747, z: 0.124906234}
+      rotation: {x: -0.082455374, y: -0.3286337, z: -0.4427701, w: 0.83015406}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot11
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.5729202, y: 1.0754324, z: 0.04591407}
+      rotation: {x: 0.054737553, y: -0.2087788, z: -0.32238138, w: 0.9216754}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot15
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.58829105, y: 1.0368288, z: 0.10780268}
+      rotation: {x: -0.0595534, y: -0.29432863, z: -0.31170672, w: 0.90147823}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot24
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.6221395, y: 0.9705287, z: 0.07609117}
+      rotation: {x: -0.08435198, y: -0.28671825, z: -0.5500577, w: 0.77981657}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot16
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.6090151, y: 1.0333539, z: 0.08669702}
+      rotation: {x: -0.058084402, y: -0.29017785, z: -0.3214427, w: 0.8994985}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot26
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.59987265, y: 0.97622615, z: 0.1351935}
+      rotation: {x: -0.044872794, y: -0.31463367, z: -0.56301427, w: 0.76289386}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot21
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.621039, y: 1.001534, z: 0.10057889}
+      rotation: {x: -0.07852988, y: -0.3125925, z: -0.43195376, w: 0.842339}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot25
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.6196579, y: 0.9692548, z: 0.10668276}
+      rotation: {x: -0.06770419, y: -0.30905575, z: -0.52705, w: 0.78874516}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot14
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.53186786, y: 1.0310205, z: 0.124694295}
+      rotation: {x: 0.18374287, y: -0.120977074, z: -0.269059, w: 0.9376622}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot12
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.53099775, y: 1.0853249, z: 0.074176475}
+      rotation: {x: 0.07429701, y: -0.2782078, z: -0.3879128, w: 0.8755593}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot13
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.531383, y: 1.059525, z: 0.106190175}
+      rotation: {x: 0.07756712, y: -0.25320366, z: -0.3663586, w: 0.89199364}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot17
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.6129211, y: 1.0287713, z: 0.060861144}
+      rotation: {x: -0.042000413, y: -0.2621783, z: -0.28185657, w: 0.9219845}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot18
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 0.6150671, y: 1.0249819, z: 0.03540689}
+      rotation: {x: -0.015859257, y: -0.25134948, z: -0.33337268, w: 0.9085343}
+      scale: {x: 1, y: 1, z: 1}
+    - name: ybot4
+      parentName: "ybot\u88C1\u526A\u65E0\u9AA8\u9ABC(Clone)"
+      position: {x: 4.687226e-19, y: 1.673961, z: 0.009282346}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

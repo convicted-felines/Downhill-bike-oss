@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 237d282c8b741284886a5e738fd28aee, type: 3}
+  m_Name: "\u7834\u98CE\u94BB"
+  m_EditorClassIdentifier: 
+  stuntDisplayName: "\u7834\u98CE\u94BB"
+  stuntSteps:
+  - requiredKey: 121
+    requiredInput:
+      inputDirection: 0
+  - requiredKey: 121
+    requiredInput:
+      inputDirection: 0
+  - requiredKey: 0
+    requiredInput:
+      inputDirection: 1
+  - requiredKey: 0
+    requiredInput:
+      inputDirection: 4
+  - requiredKey: 0
+    requiredInput:
+      inputDirection: 2
+  - requiredKey: 0
+    requiredInput:
+      inputDirection: 3
+  triggerWindow: 0.5
+  keyTimeWindow: 2
+  stuntDuration: 1.2
+  animationName: "\u7834\u98CE\u94BB"
+  animationSpeed: 1
+  isPhysicalAnimation: 0
+  physicalRotationDelta: {x: 0, y: 0, z: 0}
+  stuntSoundId: 0
+  sprintChargeReward: 300
+  stuntScore: 1500
+  isBasicAction: 0

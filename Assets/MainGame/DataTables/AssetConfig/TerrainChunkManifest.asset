@@ -1,0 +1,95 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 2a8f6d4e1b9c4321a0e7f5d3c8b69124, type: 3}
+  m_Name: TerrainChunkManifest
+  m_EditorClassIdentifier: 
+  m_Entries:
+  - m_ChunkX: -1
+    m_ChunkZ: -1
+    m_PrefabAssetName: Terrain_(-1000.00, 0.00, -1000.00)
+    m_TerrainPrefab: {fileID: 1976433541998602187, guid: ea98c91ea2c46e640a128eace0afc314,
+      type: 3}
+  - m_ChunkX: -1
+    m_ChunkZ: 0
+    m_PrefabAssetName: Terrain_(-1000.00, 0.00, 0.00)
+    m_TerrainPrefab: {fileID: 2133176305918510800, guid: 657802d9d64c5e84a9723d357fa84376,
+      type: 3}
+  - m_ChunkX: -1
+    m_ChunkZ: 1
+    m_PrefabAssetName: Terrain_(-1000.00, 0.00, 1000.00)
+    m_TerrainPrefab: {fileID: 4607949769296808595, guid: d8d6958967a7d4345a75d49d0640afcb,
+      type: 3}
+  - m_ChunkX: -1
+    m_ChunkZ: 2
+    m_PrefabAssetName: Terrain_(-1000.00, 0.00, 2000.00)
+    m_TerrainPrefab: {fileID: 180459940428481811, guid: 378f604f4cd3a524ab9e1d3ce192ecda,
+      type: 3}
+  - m_ChunkX: 0
+    m_ChunkZ: -1
+    m_PrefabAssetName: Terrain_(0.00, 0.00, -1000.00)
+    m_TerrainPrefab: {fileID: 6390130726552635942, guid: 02d454661a186624998147229d5ed69c,
+      type: 3}
+  - m_ChunkX: 0
+    m_ChunkZ: 0
+    m_PrefabAssetName: Terrain_(0.00, 0.00, 0.00)
+    m_TerrainPrefab: {fileID: 708457921881009589, guid: a5cdf5f43ad96f145ab1f9bbb098000b,
+      type: 3}
+  - m_ChunkX: 0
+    m_ChunkZ: 1
+    m_PrefabAssetName: Terrain_(0.00, 0.00, 1000.00)
+    m_TerrainPrefab: {fileID: 4754111077784008620, guid: 5e71e4a70e8b0af42b5d6a2de6090857,
+      type: 3}
+  - m_ChunkX: 0
+    m_ChunkZ: 2
+    m_PrefabAssetName: Terrain_(0.00, 0.00, 2000.00)
+    m_TerrainPrefab: {fileID: 7111682225013946941, guid: 6c12c3de0c749e74b9dac846120ed47f,
+      type: 3}
+  - m_ChunkX: 1
+    m_ChunkZ: -1
+    m_PrefabAssetName: Terrain_(1000.00, 0.00, -1000.00)
+    m_TerrainPrefab: {fileID: 5036043251851543535, guid: 92fc791db41dfb045b56c59df98306a1,
+      type: 3}
+  - m_ChunkX: 1
+    m_ChunkZ: 0
+    m_PrefabAssetName: Terrain_(1000.00, 0.00, 0.00)
+    m_TerrainPrefab: {fileID: 770419045815784244, guid: f36c326956aa78e41858f587e1638f31,
+      type: 3}
+  - m_ChunkX: 1
+    m_ChunkZ: 1
+    m_PrefabAssetName: Terrain_(1000.00, 0.00, 1000.00)
+    m_TerrainPrefab: {fileID: 2997698134795264464, guid: 3b6124a8fb48dfc4989dbc95c38d06be,
+      type: 3}
+  - m_ChunkX: 1
+    m_ChunkZ: 2
+    m_PrefabAssetName: Terrain_(1000.00, 0.00, 2000.00)
+    m_TerrainPrefab: {fileID: 5765730930497023232, guid: fdcdbfb5fc03d474e88885de70e668e0,
+      type: 3}
+  - m_ChunkX: 2
+    m_ChunkZ: -1
+    m_PrefabAssetName: Terrain_(2000.00, 0.00, -1000.00)
+    m_TerrainPrefab: {fileID: 1934344012206116630, guid: c1781dbae208c284c9236c30b5c4a51a,
+      type: 3}
+  - m_ChunkX: 2
+    m_ChunkZ: 0
+    m_PrefabAssetName: Terrain_(2000.00, 0.00, 0.00)
+    m_TerrainPrefab: {fileID: 8952319906746335357, guid: a39901c9b9340c34faacc8a2f1075d0c,
+      type: 3}
+  - m_ChunkX: 2
+    m_ChunkZ: 1
+    m_PrefabAssetName: Terrain_(2000.00, 0.00, 1000.00)
+    m_TerrainPrefab: {fileID: 721316221506660282, guid: c1d6926431521fb4d9861ccafe03e1b7,
+      type: 3}
+  - m_ChunkX: 2
+    m_ChunkZ: 2
+    m_PrefabAssetName: Terrain_(2000.00, 0.00, 2000.00)
+    m_TerrainPrefab: {fileID: 3254237220081343882, guid: 4d18a2d1845143e4385c1af37068b704,
+      type: 3}

@@ -1,0 +1,9 @@
+#	关卡配置表
+#	Id		Name	ChapterId	SceneId	ProcedureId	EntityName	EntityLogicId	Stamina	TimeLimit	ChapterName	OtherData
+#	int		string	int	int	int	string	int	int	int	string	string
+#	关卡id	策划备注	名称	章节id	跳转场景id	流程id	实体名称	实体逻辑id	体力扣除	时间限制 秒	章节名称	其他配置
+	1	角色控制教学	序章0	1	5	3	序章0	2000	0	0	自由骑行
+	2	骑行教学	序章1	1	5	4	序章1	2001	0	0	自由骑行
+	3	越野骑行	序章2	1	5	4	序章2	2002	0	0	自由骑行
+	4	高级控制特技	序章3	1	5	4	序章3	2003	0	0	自由骑行
+	5		敬请期待	2	5	4		2004	5	0	敬请期待

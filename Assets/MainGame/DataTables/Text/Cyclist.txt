@@ -1,0 +1,6 @@
+#	配置表
+#	Id		Name	AssetName	InitialEquipment
+#	int		string	string	string
+#	编号	策划备注	名称	资源名称	初始装备
+	1		角色3	CyclistModel3	
+	2		角色4	CyclistModel4	

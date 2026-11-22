@@ -1,0 +1,24 @@
+#	界面配置表
+#	Id		Name	AssetName	UIGroupName	AllowMultiInstance	PauseCoveredUIForm
+#	int		string	string	string	bool	bool
+#	界面编号	策划备注	名称	资源名称	界面组名称	是否允许多个界面实例	是否隐藏被其覆盖的界面
+	100	主界面	主界面	MenuForm	Default	FALSE	FALSE
+	101	主界面设置窗口	主界面设置	SettingForm	Popup	FALSE	FALSE
+	102	选关窗口	关卡选择窗口	ChooseLevelForm	Popup	FALSE	FALSE
+	103	游戏控制窗口	游戏控制窗口	GameControlForm	Game	FALSE	FALSE
+	104	特技输入显示窗口	特技输入显示窗口	StuntInputDisplayForm	Game	FALSE	FALSE
+	105	游戏内设置窗口	游戏内设置窗口	GameSettingForm	Popup	FALSE	FALSE
+	106	计时显示窗口	计时显示窗口	TimerForm	Info	FALSE	FALSE
+	107	关卡结束弹窗	关卡结束弹窗	LevelEndForm	Popup	FALSE	TRUE
+	109	文字弹窗	文字弹窗	LogForm	Info	TRUE	FALSE
+	110	信息提示列表窗口	信息提示列表窗口	InfoMessageListForm	Info	FALSE	FALSE
+	111	商店窗口	商店窗口	ShopForm	Popup	FALSE	TRUE
+	112	游戏选项窗口	游戏选项窗口	GameOptionForm	Popup	FALSE	FALSE
+	113	特技解锁窗口	特技解锁窗口	StuntUnlockTableForm	Popup	FALSE	FALSE
+	114	小游戏开始提示窗口	小游戏开始提示窗口	MiniGameStartPromptForm	Popup	FALSE	FALSE
+	115	金币窗口	金币窗口	GoldForm	Info	FALSE	FALSE
+	116	体力窗口	体力窗口	StaminaForm	Info	FALSE	FALSE
+	117	主界面抖音扩展	主界面抖音扩展	MenuForm_DouYinAdditional	Default	FALSE	FALSE
+	118	主界面微信扩展	主界面微信扩展	MenuForm_WeiChatAdditional	Default	FALSE	FALSE
+	119	游戏控制窗口电脑端	游戏控制窗口电脑端	GameControlForm_pc	Game	FALSE	FALSE
+	120	抖音添加侧边栏示例	抖音添加侧边栏示例	TTAddSideExampleForm	Popup	FALSE	FALSE

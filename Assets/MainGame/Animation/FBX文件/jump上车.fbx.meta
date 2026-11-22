@@ -1,0 +1,434 @@
+fileFormatVersion: 2
+guid: 23aa070fe96580642aab321c76ef786f
+ModelImporter:
+  serializedVersion: 22200
+  internalIDToNameTable: []
+  externalObjects: {}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: "\nClip '\u4E0A\u8F66' has import animation warnings
+      that might lower retargeting quality:\nNote: Activate translation DOF on avatar
+      to improve retargeting quality.\n\t'cyclist_jumpon_skel_back_l' is inbetween
+      humanoid transforms and has rotation animation that will be discarded.\n"
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations:
+    - serializedVersion: 16
+      name: "\u4E0A\u8F66"
+      takeName: "\u4E0A\u8F66"
+      internalID: -8478341783481612640
+      firstFrame: 0
+      lastFrame: 64
+      wrapMode: 0
+      orientationOffsetY: 0
+      level: 0
+      cycleOffset: 0
+      loop: 0
+      hasAdditiveReferencePose: 0
+      loopTime: 0
+      loopBlend: 0
+      loopBlendOrientation: 0
+      loopBlendPositionY: 0
+      loopBlendPositionXZ: 0
+      keepOriginalOrientation: 0
+      keepOriginalPositionY: 1
+      keepOriginalPositionXZ: 0
+      heightFromFeet: 0
+      mirror: 0
+      bodyMask: 01000000010000000100000001000000010000000100000001000000010000000100000001000000010000000100000001000000
+      curves: []
+      events: []
+      transformMask: []
+      maskType: 3
+      maskSource: {instanceID: 0}
+      additiveReferencePoseFrame: 0
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: cyclist_jumpon_skel_hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_leg_ul
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_leg_ur
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_leg_ll
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_leg_lr
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_foot_l
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_foot_r
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_back_u
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_neck
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_head
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_shoulder_l
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_shoulder_r
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_arm_ul
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_arm_ur
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_arm_ll
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_arm_lr
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_hand_l
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_hand_r
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_foot_l_effector
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_foot_r_effector
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: cyclist_jumpon_skel_head_effector
+      humanName: RightEye
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: "jump\u4E0A\u8F66(Clone)"
+      parentName: 
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_hips
+      parentName: "jump\u4E0A\u8F66(Clone)"
+      position: {x: 0.00007205398, y: 0.0879283, z: -0.0015869051}
+      rotation: {x: -0.0018320994, y: 0.07627562, z: 0.005096506, w: 0.9970721}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_back_l
+      parentName: cyclist_jumpon_skel_hips
+      position: {x: 0.00019254269, y: 0.0091250595, z: -0.0020745348}
+      rotation: {x: 0.43742663, y: -0.5573649, z: -0.44929454, w: 0.5441845}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_back_u
+      parentName: cyclist_jumpon_skel_back_l
+      position: {x: -0.023852793, y: -0.0000000025367606, z: 0.0000000018971023}
+      rotation: {x: 0.05873785, y: 0.013084277, z: -0.21219124, w: 0.97537357}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_neck
+      parentName: cyclist_jumpon_skel_back_u
+      position: {x: -0.01842884, y: 0.0000000032102818, z: -0.0000000016767517}
+      rotation: {x: -0.0014325081, y: -0.005851899, z: -0.1685675, w: 0.98567176}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_head
+      parentName: cyclist_jumpon_skel_neck
+      position: {x: -0.016492527, y: -0.0000000036067824, z: -9.361983e-10}
+      rotation: {x: 0.036910143, y: -0.008225962, z: -0.40520197, w: 0.91344476}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_head_effector
+      parentName: cyclist_jumpon_skel_head
+      position: {x: -0.010198039, y: 1.5642353e-10, z: 6.5286837e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_shoulder_l
+      parentName: cyclist_jumpon_skel_back_u
+      position: {x: -0.015540879, y: 0.002491309, z: 0.0029645145}
+      rotation: {x: -0.03872582, y: 0.5731742, z: -0.19682914, w: 0.7944998}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_arm_ul
+      parentName: cyclist_jumpon_skel_shoulder_l
+      position: {x: -0.013595285, y: -1.8213554e-10, z: 1.3338308e-10}
+      rotation: {x: -0.03624465, y: 0.1515545, z: 0.09281601, w: 0.9834139}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_arm_ll
+      parentName: cyclist_jumpon_skel_arm_ul
+      position: {x: -0.027377063, y: 2.9343073e-13, z: 2.20484e-12}
+      rotation: {x: -0.0033902552, y: -0.009711307, z: -0.023866383, w: 0.9996622}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_hand_l
+      parentName: cyclist_jumpon_skel_arm_ll
+      position: {x: -0.024130818, y: -1.8351776e-12, z: 1.500182e-12}
+      rotation: {x: 0.8422947, y: 0.15210028, z: -0.04130749, w: 0.51545995}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_hand_l_effector
+      parentName: cyclist_jumpon_skel_hand_l
+      position: {x: -0.010000003, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_shoulder_r
+      parentName: cyclist_jumpon_skel_back_u
+      position: {x: -0.015528139, y: 0.0025033217, z: -0.0029518255}
+      rotation: {x: 0.0014374146, y: -0.7095681, z: -0.04964198, w: 0.7028847}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_arm_ur
+      parentName: cyclist_jumpon_skel_shoulder_r
+      position: {x: -0.013575678, y: -1.8650291e-10, z: 1.2676937e-11}
+      rotation: {x: -0.48323566, y: -0.0694627, z: 0.06472036, w: 0.87032735}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_arm_lr
+      parentName: cyclist_jumpon_skel_arm_ur
+      position: {x: -0.02737707, y: -1.0674302e-12, z: -7.2878053e-13}
+      rotation: {x: -0.00026008478, y: -0.00036565203, z: -0.016735347, w: 0.99985987}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_hand_r
+      parentName: cyclist_jumpon_skel_arm_lr
+      position: {x: -0.024130384, y: 2.3839333e-12, z: -1.6449993e-12}
+      rotation: {x: -0.35435197, y: -0.13519946, z: -0.011817301, w: 0.9252114}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_hand_r_effector
+      parentName: cyclist_jumpon_skel_hand_r
+      position: {x: -0.010000003, y: 0, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_leg_ul
+      parentName: cyclist_jumpon_skel_hips
+      position: {x: -0.00899307, y: -0.0041898787, z: -0.0011310618}
+      rotation: {x: 0.4664291, y: 0.4825115, z: 0.49904248, w: 0.5482546}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_leg_ll
+      parentName: cyclist_jumpon_skel_leg_ul
+      position: {x: -0.04011289, y: -0.0000000024349203, z: 0.0000000017258349}
+      rotation: {x: 0.0008883268, y: -0.0064496477, z: 0.12621893, w: 0.9919811}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_foot_l
+      parentName: cyclist_jumpon_skel_leg_ll
+      position: {x: -0.036671333, y: -0.0000000027093738, z: 4.2142395e-10}
+      rotation: {x: 0.06785503, y: -0.16618763, z: -0.6673294, w: 0.72280633}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_foot_l_effector
+      parentName: cyclist_jumpon_skel_foot_l
+      position: {x: -0.020024985, y: 1.802644e-10, z: 4.1892567e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_leg_ur
+      parentName: cyclist_jumpon_skel_hips
+      position: {x: 0.009106738, y: -0.0041971863, z: -0.0011310127}
+      rotation: {x: 0.48388073, y: 0.5600308, z: 0.43309867, w: 0.5144419}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_leg_lr
+      parentName: cyclist_jumpon_skel_leg_ur
+      position: {x: -0.040112887, y: -0.0000000020865725, z: -3.656499e-10}
+      rotation: {x: -0.00077230413, y: -0.005724514, z: 0.1704389, w: 0.9853513}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_foot_r
+      parentName: cyclist_jumpon_skel_leg_lr
+      position: {x: -0.03687231, y: -0.0000000024759015, z: 7.984951e-10}
+      rotation: {x: -0.010792268, y: -0.05748914, z: -0.65599215, w: 0.75249773}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cyclist_jumpon_skel_foot_r_effector
+      parentName: cyclist_jumpon_skel_foot_r
+      position: {x: -0.020024985, y: 1.802644e-10, z: 4.1892567e-10}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

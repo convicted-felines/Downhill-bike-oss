@@ -1,0 +1,6 @@
+#	默认配置
+#	配置项	策划备注	配置值
+	Game.Id		Ogre Farm
+	Scene.Menu	菜单场景	1
+	Scene.Main	主场景	2
+	Scene.BicycleBase	自行车基础场景	3

@@ -1,0 +1,8 @@
+#	配置表
+#	Id		Name	AssetName
+#	int		string	string
+#	编号	策划备注	名称	资源名称
+	1	日常单车	车1	DailyBike
+	2	公路车	车2	RoadBike
+	3	特技小轮车	车3	BMXBike
+	4	越野车	车4	WildBike

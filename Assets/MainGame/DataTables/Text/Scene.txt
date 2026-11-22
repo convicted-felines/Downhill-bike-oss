@@ -1,0 +1,9 @@
+#	场景配置表
+#	Id		Name	AssetName
+#	int		string	string
+#	场景编号	策划备注	名称	资源名称
+	1	游戏入口场景	入口场景	GameEntryScene
+	2	菜单场景	菜单场景	Menu
+	3	自由模式场景	自由模式场景	FreeMode
+	4	新手教程场景	新手教程场景	TutorialMode
+	5	关卡游戏场景	关卡游戏场景	LevelGame

@@ -1,0 +1,210 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f6e2ba9a4800d1d46b990bf12fcc748a, type: 3}
+  m_Name: "IK\u914D\u7F6E"
+  m_EditorClassIdentifier: 
+  ikConfigs:
+  - name: "\u6B65\u884C"
+    config:
+      globalIkWeight: 0
+      hipsWeight: 0
+      hipsSeatWeight: 0
+      hipsLeapPointWeight: 0
+      hipsTakeoffPointWeight: 0
+      chestWeight: 0
+      leftFootWeight: 0
+      rightFootWeight: 0
+      leftFootIdleWeight: 0
+      leftHandWeight: 0
+      rightHandWeight: 0
+      headWeight: 0
+    enterBlendDuration: 0.2
+  - name: "\u4F20\u9001"
+    config:
+      globalIkWeight: 1
+      hipsWeight: 0
+      hipsSeatWeight: 0
+      hipsLeapPointWeight: 0
+      hipsTakeoffPointWeight: 0
+      chestWeight: 0
+      leftFootWeight: 0
+      rightFootWeight: 0
+      leftFootIdleWeight: 0
+      leftHandWeight: 0
+      rightHandWeight: 0.62
+      headWeight: 0
+    enterBlendDuration: 0.15
+  - name: ridebike
+    config:
+      globalIkWeight: 1
+      hipsWeight: 1
+      hipsSeatWeight: 0.8
+      hipsLeapPointWeight: 0
+      hipsTakeoffPointWeight: 0
+      chestWeight: 0
+      leftFootWeight: 1
+      rightFootWeight: 0.094
+      leftFootIdleWeight: 0
+      leftHandWeight: 0.874
+      rightHandWeight: 0.878
+      headWeight: 0
+    enterBlendDuration: 0.2
+  - name: offbike
+    config:
+      globalIkWeight: 0
+      hipsWeight: 0
+      hipsSeatWeight: 0
+      hipsLeapPointWeight: 0
+      hipsTakeoffPointWeight: 0
+      chestWeight: 0
+      leftFootWeight: 0
+      rightFootWeight: 0
+      leftFootIdleWeight: 0
+      leftHandWeight: 0.851
+      rightHandWeight: 0.88
+      headWeight: 0
+    enterBlendDuration: 1
+  - name: onbike_idle
+    config:
+      globalIkWeight: 1
+      hipsWeight: 1
+      hipsSeatWeight: 1
+      hipsLeapPointWeight: 0
+      hipsTakeoffPointWeight: 0
+      chestWeight: 0.565
+      leftFootWeight: 1
+      rightFootWeight: 1
+      leftFootIdleWeight: 0
+      leftHandWeight: 1
+      rightHandWeight: 1
+      headWeight: 0
+    enterBlendDuration: 0.2
+  - name: onbike_move
+    config:
+      globalIkWeight: 1
+      hipsWeight: 1
+      hipsSeatWeight: 1
+      hipsLeapPointWeight: 0
+      hipsTakeoffPointWeight: 0
+      chestWeight: 0.708
+      leftFootWeight: 1
+      rightFootWeight: 1
+      leftFootIdleWeight: 0
+      leftHandWeight: 1
+      rightHandWeight: 1
+      headWeight: 0
+    enterBlendDuration: 0.2
+  - name: onbike_sprint
+    config:
+      globalIkWeight: 1
+      hipsWeight: 1
+      hipsSeatWeight: 0.805
+      hipsLeapPointWeight: 0
+      hipsTakeoffPointWeight: 0
+      chestWeight: 1
+      leftFootWeight: 1
+      rightFootWeight: 1
+      leftFootIdleWeight: 0
+      leftHandWeight: 1
+      rightHandWeight: 1
+      headWeight: 0
+    enterBlendDuration: 0.2
+  - name: onbike_charge
+    config:
+      globalIkWeight: 1
+      hipsWeight: 1
+      hipsSeatWeight: 0
+      hipsLeapPointWeight: 1
+      hipsTakeoffPointWeight: 0
+      chestWeight: 0.365
+      leftFootWeight: 1
+      rightFootWeight: 1
+      leftFootIdleWeight: 0
+      leftHandWeight: 1
+      rightHandWeight: 1
+      headWeight: 0
+    enterBlendDuration: 0.2
+  - name: onbike_jump
+    config:
+      globalIkWeight: 1
+      hipsWeight: 1
+      hipsSeatWeight: 0
+      hipsLeapPointWeight: 0
+      hipsTakeoffPointWeight: 1
+      chestWeight: 1
+      leftFootWeight: 1
+      rightFootWeight: 1
+      leftFootIdleWeight: 0
+      leftHandWeight: 1
+      rightHandWeight: 1
+      headWeight: 0
+    enterBlendDuration: 0.1
+  - name: onbike_inAir
+    config:
+      globalIkWeight: 1
+      hipsWeight: 1
+      hipsSeatWeight: 0.638
+      hipsLeapPointWeight: 0
+      hipsTakeoffPointWeight: 0.219
+      chestWeight: 1
+      leftFootWeight: 1
+      rightFootWeight: 1
+      leftFootIdleWeight: 0
+      leftHandWeight: 1
+      rightHandWeight: 1
+      headWeight: 0
+    enterBlendDuration: 0.4
+  - name: onbike_land
+    config:
+      globalIkWeight: 1
+      hipsWeight: 1
+      hipsSeatWeight: 0.53
+      hipsLeapPointWeight: 0.554
+      hipsTakeoffPointWeight: 0
+      chestWeight: 1
+      leftFootWeight: 1
+      rightFootWeight: 1
+      leftFootIdleWeight: 0
+      leftHandWeight: 1
+      rightHandWeight: 1
+      headWeight: 0
+    enterBlendDuration: 0.05
+  - name: "\u624B\u6293\u8F66\u628A\u914D\u7F6E"
+    config:
+      globalIkWeight: 1
+      hipsWeight: 0
+      hipsSeatWeight: 0
+      hipsLeapPointWeight: 0
+      hipsTakeoffPointWeight: 0
+      chestWeight: 0
+      leftFootWeight: 0
+      rightFootWeight: 0
+      leftFootIdleWeight: 0
+      leftHandWeight: 1
+      rightHandWeight: 1
+      headWeight: 0
+    enterBlendDuration: 0.15
+  - name: "\u65E0ik\u7ED1\u5B9A\u914D\u7F6E"
+    config:
+      globalIkWeight: 1
+      hipsWeight: 0
+      hipsSeatWeight: 0
+      hipsLeapPointWeight: 0
+      hipsTakeoffPointWeight: 0
+      chestWeight: 0
+      leftFootWeight: 0
+      rightFootWeight: 0
+      leftFootIdleWeight: 0
+      leftHandWeight: 0
+      rightHandWeight: 0
+      headWeight: 0
+    enterBlendDuration: 0.15
