@@ -725,8 +725,10 @@ namespace MainGame
                 return EditorSettingStorageMode.DefaultFile;
             }
 
-            if (string.Equals(helperTypeName, PlayerPrefsSettingHelperTypeName, StringComparison.Ordinal))
+            if (string.Equals(helperTypeName, PlayerPrefsSettingHelperTypeName, StringComparison.Ordinal)
+                || string.Equals(helperTypeName, DouYinSettingHelperTypeName, StringComparison.Ordinal))
             {
+                // DouYinSettingHelper 在 Editor 下回退到 PlayerPrefs，编辑器读写走同一路径。
                 return EditorSettingStorageMode.PlayerPrefs;
             }
 

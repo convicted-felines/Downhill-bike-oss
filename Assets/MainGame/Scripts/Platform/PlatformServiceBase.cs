@@ -83,7 +83,7 @@ namespace MainGame
         }
 
         /// <summary>
-        /// 金币不足默认响应：显示提示。具体平台可覆盖为广告兑换等逻辑。
+        /// 金币不足默认响应：仅提示。具体平台（如抖音）可覆盖为弹广告发放金币。
         /// </summary>
         public virtual PlatformResourceResolveResult HandleInsufficientGold(int requiredAmount, Action onResolved = null)
         {
@@ -109,6 +109,23 @@ namespace MainGame
         /// 标记异步处理中（如广告弹窗）。调用方应自行在补满成功后调用传入的 onResolved。
         /// </summary>
         protected PlatformResourceResolveResult NotifyStaminaResolvePendingAsync()
+        {
+            return PlatformResourceResolveResult.PendingAsync;
+        }
+
+        /// <summary>
+        /// 金币已发放后通知业务：同步解决时立即回调并返回 <see cref="PlatformResourceResolveResult.ResolvedImmediately"/>。
+        /// </summary>
+        protected PlatformResourceResolveResult NotifyGoldResolvedImmediately(Action onResolved)
+        {
+            onResolved?.Invoke();
+            return PlatformResourceResolveResult.ResolvedImmediately;
+        }
+
+        /// <summary>
+        /// 标记金币异步处理中（如广告弹窗）。调用方应自行在发放成功后调用传入的 onResolved。
+        /// </summary>
+        protected PlatformResourceResolveResult NotifyGoldResolvePendingAsync()
         {
             return PlatformResourceResolveResult.PendingAsync;
         }

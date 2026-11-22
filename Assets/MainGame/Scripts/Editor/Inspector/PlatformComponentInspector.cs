@@ -48,6 +48,8 @@ namespace UnityGameFramework.Editor
             }
             EditorGUI.EndDisabledGroup();
 
+            DrawSelectedHelperSettings(t);
+
             if (EditorApplication.isPlaying && IsPrefabInHierarchy(t.gameObject))
             {
                 EditorGUILayout.LabelField("Current Platform", t.CurrentPlatform.ToString());
@@ -96,6 +98,125 @@ namespace UnityGameFramework.Editor
                     EditorGUILayout.HelpBox("You must set Custom Platform Helper.", MessageType.Error);
                 }
             }
+        }
+
+        /// <summary>
+        /// 绘制当前 Platform Helper 上的可序列化配置（如抖音体力补满广告位 Id）。
+        /// 类型名模式下会在同物体上挂载对应服务组件，以便配置能持久化到场景。
+        /// </summary>
+        private void DrawSelectedHelperSettings(MainGame.PlatformComponent platformComponent)
+        {
+            MainGame.PlatformServiceBase helper = ResolveHelperForInspector(platformComponent);
+            if (helper == null)
+            {
+                return;
+            }
+
+            EditorGUILayout.Space();
+            EditorGUILayout.LabelField("Platform Helper Settings", EditorStyles.boldLabel);
+            EditorGUILayout.LabelField("Helper", helper.GetType().Name);
+
+            SerializedObject helperSerializedObject = new SerializedObject(helper);
+            helperSerializedObject.UpdateIfRequiredOrScript();
+
+            SerializedProperty iterator = helperSerializedObject.GetIterator();
+            bool enterChildren = true;
+            bool hasVisibleProperty = false;
+            while (iterator.NextVisible(enterChildren))
+            {
+                enterChildren = false;
+                if (iterator.propertyPath == "m_Script")
+                {
+                    continue;
+                }
+
+                hasVisibleProperty = true;
+                EditorGUI.BeginDisabledGroup(EditorApplication.isPlayingOrWillChangePlaymode);
+                {
+                    EditorGUILayout.PropertyField(iterator, true);
+                }
+                EditorGUI.EndDisabledGroup();
+            }
+
+            if (!hasVisibleProperty)
+            {
+                EditorGUILayout.HelpBox("Selected platform helper has no configurable fields.", MessageType.Info);
+            }
+
+            helperSerializedObject.ApplyModifiedProperties();
+        }
+
+        private MainGame.PlatformServiceBase ResolveHelperForInspector(MainGame.PlatformComponent platformComponent)
+        {
+            if (platformComponent == null)
+            {
+                return null;
+            }
+
+            if (m_PlatformHelperTypeNameIndex <= 0)
+            {
+                return m_CustomPlatformHelper.objectReferenceValue as MainGame.PlatformServiceBase;
+            }
+
+            string typeName = m_PlatformHelperTypeName.stringValue;
+            Type helperType = FindRuntimeType(typeName);
+            if (helperType == null || !typeof(MainGame.PlatformServiceBase).IsAssignableFrom(helperType))
+            {
+                return null;
+            }
+
+            MainGame.PlatformServiceBase existing = platformComponent.GetComponent(helperType) as MainGame.PlatformServiceBase;
+            if (existing != null)
+            {
+                return existing;
+            }
+
+            if (EditorApplication.isPlayingOrWillChangePlaymode)
+            {
+                return platformComponent.GetComponentInChildren(helperType, true) as MainGame.PlatformServiceBase;
+            }
+
+            return Undo.AddComponent(platformComponent.gameObject, helperType) as MainGame.PlatformServiceBase;
+        }
+
+        private static Type FindRuntimeType(string typeName)
+        {
+            if (string.IsNullOrEmpty(typeName))
+            {
+                return null;
+            }
+
+            string[] assemblyNames =
+            {
+                "Assembly-CSharp",
+                "UnityGameFramework.Runtime"
+            };
+
+            foreach (string assemblyName in assemblyNames)
+            {
+                Assembly assembly = null;
+                try
+                {
+                    assembly = Assembly.Load(assemblyName);
+                }
+                catch
+                {
+                    continue;
+                }
+
+                if (assembly == null)
+                {
+                    continue;
+                }
+
+                Type type = assembly.GetType(typeName);
+                if (type != null)
+                {
+                    return type;
+                }
+            }
+
+            return Type.GetType(typeName);
         }
 
         private void RefreshTypeNames()

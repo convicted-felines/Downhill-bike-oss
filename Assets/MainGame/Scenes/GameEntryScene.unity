@@ -207,6 +207,7 @@ GameObject:
   m_Component:
   - component: {fileID: 399063674}
   - component: {fileID: 399063675}
+  - component: {fileID: 399063676}
   m_Layer: 0
   m_Name: Plantform
   m_TagString: Untagged
@@ -242,8 +243,23 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_InitializeOnAwake: 1
-  m_PlatformHelperTypeName: MainGame.DefaultPlatformService
+  m_PlatformHelperTypeName: MainGame.DouYinMiniGamePlatformService
   m_CustomPlatformHelper: {fileID: 0}
+--- !u!114 &399063676
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 399063673}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ebf5e80d233079b42b003bf5269cba60, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_StaminaRefillRewardedAdUnitId: 3bnj4m6f2cg3a1b54a
+  m_GoldRefillRewardedAdUnitId: 3bnj4m6f2cg3a1b54a
+  m_GoldRefillRewardAmount: 3000
 --- !u!850595691 &655255744
 LightingSettings:
   m_ObjectHideFlags: 0
@@ -645,7 +661,7 @@ PrefabInstance:
     - target: {fileID: 5260654791754660822, guid: 419c7e1a3a27841debb0a95b47d38bd3,
         type: 3}
       propertyPath: m_SettingHelperTypeName
-      value: UnityGameFramework.Runtime.DefaultSettingHelper
+      value: MainGame.DouYinSettingHelper
       objectReference: {fileID: 0}
     - target: {fileID: 5260654791754696314, guid: 419c7e1a3a27841debb0a95b47d38bd3,
         type: 3}

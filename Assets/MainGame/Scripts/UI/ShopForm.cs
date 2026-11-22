@@ -1535,7 +1535,8 @@ namespace MainGame
                     Log.Warning("ShopForm purchase: {0}", errorMessage);
                     if (GameEntry.Platform != null)
                     {
-                        GameEntry.Platform.HandleInsufficientGold(shop.Price, () => OnShopRowPurchaseClicked(shopId));
+                        // 仅引导观看广告获得金币；不自动重试购买，避免玩家误以为未到账。
+                        GameEntry.Platform.HandleInsufficientGold(shop.Price);
                     }
                     else if (GameEntry.UI != null)
                     {

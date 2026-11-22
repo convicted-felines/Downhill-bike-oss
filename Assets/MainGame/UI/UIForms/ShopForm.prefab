@@ -2516,6 +2516,11 @@ PrefabInstance:
       propertyPath: m_Name
       value: addgold
       objectReference: {fileID: 0}
+    - target: {fileID: 5345289934266879448, guid: 9845517358ddc5246bbc00516c74acfb,
+        type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5651529760502851216, guid: 9845517358ddc5246bbc00516c74acfb,
         type: 3}
       propertyPath: m_Pivot.x

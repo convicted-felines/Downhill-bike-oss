@@ -107,9 +107,11 @@ namespace MainGame
             {
                 if (GameEntry.BuiltinData == null || !GameEntry.BuiltinData.TryConsumeStamina(staminaCost))
                 {
+                    // 平台可能改用同一弹窗展示补体力提示，会关掉当前窗；回调勿依赖 m_Data。
+                    IMiniGameStartPromptHost host = m_Data.Host;
                     if (GameEntry.Platform != null)
                     {
-                        GameEntry.Platform.HandleInsufficientStamina(staminaCost, TryConfirmStartAfterStaminaResolved);
+                        GameEntry.Platform.HandleInsufficientStamina(staminaCost, () => TryConfirmStartAfterStaminaResolved(host, staminaCost));
                     }
                     else if (GameEntry.UI != null)
                     {
@@ -123,14 +125,9 @@ namespace MainGame
             ConfirmStartAndClose();
         }
 
-        private void TryConfirmStartAfterStaminaResolved()
+        private void TryConfirmStartAfterStaminaResolved(IMiniGameStartPromptHost host, int staminaCost)
         {
-            if (m_Data == null || m_Data.IsResultPrompt)
-            {
-                return;
-            }
-
-            int staminaCost = Mathf.Max(0, m_Data.StaminaCost);
+            staminaCost = Mathf.Max(0, staminaCost);
             if (staminaCost > 0)
             {
                 if (GameEntry.BuiltinData == null || !GameEntry.BuiltinData.TryConsumeStamina(staminaCost))
@@ -144,7 +141,13 @@ namespace MainGame
                 }
             }
 
-            ConfirmStartAndClose();
+            host?.OnStartPromptConfirmed();
+
+            // 原弹窗可能已被补体力弹窗替换关闭；若仍是本窗则一并关掉。
+            if (m_Data != null)
+            {
+                Close(true);
+            }
         }
 
         private void ConfirmStartAndClose()

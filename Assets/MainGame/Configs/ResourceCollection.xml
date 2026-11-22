@@ -111,6 +111,7 @@
       <Asset Guid="7a4df00e65fd6f648ba6bf662520d7e5" ResourceName="anim" />
       <Asset Guid="7a9310f4493966d47a15a36b622d3d13" ResourceName="anim" />
       <Asset Guid="7b315687d935ad44faac2df2d3fdd26f" ResourceName="sound" />
+      <Asset Guid="7db7932003bc74f4f9008523969e8234" ResourceName="ui" />
       <Asset Guid="7e5f0f2aedf84f245ab306d03030ef48" ResourceName="entity" />
       <Asset Guid="80f643cc7391c6e4181a9005698a9c7e" ResourceName="entity" />
       <Asset Guid="836ef38fada5e5247856bcc116787a69" ResourceName="data" />
@@ -177,13 +178,13 @@
       <Asset Guid="d49b777e542d4444bafd312b20beb2b5" ResourceName="model" />
       <Asset Guid="d57cd6ff9c558d440a986c2bb82ddb64" ResourceName="data" />
       <Asset Guid="d63375cd5166d034f90ac8b0fe3c4250" ResourceName="entity" />
+      <Asset Guid="d74f5a857a189674bb2355eb196d885c" ResourceName="ui" />
       <Asset Guid="d81369acabc034a4a8fbf82412dfacdd" ResourceName="sound" />
       <Asset Guid="d8d6958967a7d4345a75d49d0640afcb" ResourceName="model" />
       <Asset Guid="d964053f47e54d64fb27fad3ac1c9580" ResourceName="sound" />
       <Asset Guid="d9c158f6e87d3fa4aae0733a2e7f4615" ResourceName="sound" />
       <Asset Guid="da2a2de377a40804792475daa556248b" ResourceName="anim" />
       <Asset Guid="dbefe613c757b9f4ab1118ffa9e399d4" ResourceName="entity" />
-      <Asset Guid="dd5fd67d01b5daa4790c00f853f33f1c" ResourceName="data" />
       <Asset Guid="de77b6fcbefc30d48aeab16122e4270e" ResourceName="anim" />
       <Asset Guid="df18964d5dea0374ab114d25067db399" ResourceName="entity" />
       <Asset Guid="df4bd778df88d5d4ca19b020e55d6ac3" ResourceName="data" />

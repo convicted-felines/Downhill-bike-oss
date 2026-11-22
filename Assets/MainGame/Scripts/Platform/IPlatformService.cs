@@ -34,7 +34,7 @@ namespace MainGame
 
         /// <summary>
         /// 金币不足时的平台响应。
-        /// 默认平台显示提示；其他平台可按需扩展（广告兑换等）。
+        /// 默认平台仅提示；抖音等可弹广告窗发放金币。回调仅表示金币已到账，业务层不应默认自动重试购买。
         /// </summary>
         /// <param name="requiredAmount">本次需要的金币。</param>
         /// <param name="onResolved">资源已可用时的回调（同步解决时也会立即调用）。</param>

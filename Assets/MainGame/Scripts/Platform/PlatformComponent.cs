@@ -200,19 +200,49 @@ namespace MainGame
 
         private PlatformServiceBase CreatePlatformService()
         {
-            PlatformServiceBase platformService = Helper.CreateHelper(m_PlatformHelperTypeName, m_CustomPlatformHelper);
+            // 优先使用同物体上已挂好的 Helper（Inspector 配过的 SerializeField 会保留）。
+            PlatformServiceBase platformService = FindAttachedPlatformHelper();
+            if (platformService == null)
+            {
+                platformService = Helper.CreateHelper(m_PlatformHelperTypeName, m_CustomPlatformHelper);
+            }
+
             if (platformService == null)
             {
                 return null;
             }
 
-            platformService.name = "Platform Service";
-            Transform cachedTransform = platformService.transform;
-            cachedTransform.SetParent(transform);
-            cachedTransform.localScale = Vector3.one;
-            cachedTransform.localPosition = Vector3.zero;
-            cachedTransform.localRotation = Quaternion.identity;
+            // 同物体上的 Inspector 配置 Helper 不改名、不重挂；仅 CreateHelper 新建的子物体需要整理。
+            if (platformService.gameObject != gameObject)
+            {
+                platformService.name = "Platform Service";
+                Transform cachedTransform = platformService.transform;
+                cachedTransform.SetParent(transform);
+                cachedTransform.localScale = Vector3.one;
+                cachedTransform.localPosition = Vector3.zero;
+                cachedTransform.localRotation = Quaternion.identity;
+            }
+
             return platformService;
+        }
+
+        /// <summary>
+        /// 查找与 <see cref="m_PlatformHelperTypeName"/> 匹配、已挂在本物体上的平台服务（含 Inspector 配置）。
+        /// </summary>
+        private PlatformServiceBase FindAttachedPlatformHelper()
+        {
+            if (string.IsNullOrEmpty(m_PlatformHelperTypeName))
+            {
+                return null;
+            }
+
+            Type helperType = Utility.Assembly.GetType(m_PlatformHelperTypeName);
+            if (helperType == null || !typeof(PlatformServiceBase).IsAssignableFrom(helperType))
+            {
+                return null;
+            }
+
+            return GetComponent(helperType) as PlatformServiceBase;
         }
 
         private PlatformType ResolvePlatformType()

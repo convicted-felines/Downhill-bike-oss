@@ -64,15 +64,18 @@ namespace MainGame
 
         /// <summary>
         /// 体力不足：后续在此弹窗引导观看激励广告补满体力。
-        /// 合并到微信分支后改为类似：
-        /// <code>
-        /// OpenAdPopup(() => { GameEntry.BuiltinData.RefillStaminaToMax(); onResolved?.Invoke(); });
-        /// return NotifyStaminaResolvePendingAsync();
-        /// </code>
         /// </summary>
         public override PlatformResourceResolveResult HandleInsufficientStamina(int requiredAmount, Action onResolved = null)
         {
             return base.HandleInsufficientStamina(requiredAmount, onResolved);
+        }
+
+        /// <summary>
+        /// 金币不足：后续在此弹窗引导观看激励广告发放金币。
+        /// </summary>
+        public override PlatformResourceResolveResult HandleInsufficientGold(int requiredAmount, Action onResolved = null)
+        {
+            return base.HandleInsufficientGold(requiredAmount, onResolved);
         }
     }
 }

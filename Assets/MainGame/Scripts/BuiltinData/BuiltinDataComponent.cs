@@ -30,6 +30,7 @@ namespace MainGame
         private const string PersistentDataJsonFileName = "PersistentDataSnapshot.json";
         private static readonly string DefaultSettingHelperTypeName = typeof(DefaultSettingHelper).FullName;
         private static readonly string PlayerPrefsSettingHelperTypeName = typeof(PlayerPrefsSettingHelper).FullName;
+        private static readonly string DouYinSettingHelperTypeName = typeof(DouYinSettingHelper).FullName;
         private static readonly BindingFlags EditorPrivateInstanceFlags = BindingFlags.Instance | BindingFlags.NonPublic;
 #endif
 

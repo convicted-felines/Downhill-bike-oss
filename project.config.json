@@ -1,0 +1,23 @@
+{
+    "appid": "<YOUR_APPID>",
+    "projectname": "速降单车",
+    "unity": {
+        "build": {
+            "webgl": "",
+            "native": {
+                "il2cpp": "",
+                "apk": "",
+                "fullApk": ""
+            },
+            "instantGame": ""
+        },
+        "publishType": "2",
+        "starkSdkVersion": "Without StarkSDK",
+        "unityToolsVersion": null,
+        "unityEngineVersion": "2022.3.62f3c1",
+        "arch": "both"
+    },
+    "setting": {
+        "urlCheck": false
+    }
+}
